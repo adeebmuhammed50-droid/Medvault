@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Metformin",
+    "family": "Biguanide",
+    "classification": "Oral Antidiabetic",
+
+    "system": {
+      "primary": "Endocrine",
+      "secondary": "Metabolic"
+    },
+
+    "organEffect": [
+      "Liver: ↓ gluconeogenesis",
+      "Muscle: ↑ glucose uptake",
+      "Intestine: ↓ glucose absorption"
+    ],
+
+    "dose": "500 mg once or twice daily (max 2000–2550 mg/day)",
+
+    "introduction": "First-line drug for Type 2 Diabetes Mellitus.",
+    "mechanism": "Activates AMPK → decreases hepatic glucose production",
+    "uses": "Type 2 DM, PCOS",
+    "contraindications": "Renal failure, metabolic acidosis",
+    "adverseEffects": "GI upset, lactic acidosis (rare)"
+  },
+
+  {
+    "name": "Aspirin",
+    "family": "NSAID",
+    "classification": "Salicylate",
+
+    "system": {
+      "primary": "Cardiovascular",
+      "secondary": "Hematologic"
+    },
+
+    "organEffect": [
+      "Platelets: irreversible COX inhibition",
+      "Blood: ↓ aggregation",
+      "GI tract: gastric irritation"
+    ],
+
+    "dose": "75–325 mg/day (antiplatelet), higher for pain/fever",
+
+    "introduction": "Analgesic, antipyretic, antiplatelet drug.",
+    "mechanism": "Irreversible COX-1 inhibition → ↓ thromboxane A2",
+    "uses": "MI prevention, stroke prevention, pain, fever",
+    "contraindications": "Bleeding disorders, peptic ulcer",
+    "adverseEffects": "Gastric irritation, bleeding, tinnitus (toxicity)"
+  }
+]
